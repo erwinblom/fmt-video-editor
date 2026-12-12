@@ -22,6 +22,7 @@ docs/PRIVACY.md
 docs/PROJECT.md
 docs/PUBLICATIESTATUS.md
 README.md
+lees-dit-eerst.txt
 docs/RECHTEN.md
 docs/REDACTIEREGELS.md
 docs/SECURITY.md

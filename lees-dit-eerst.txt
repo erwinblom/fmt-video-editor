@@ -1,0 +1,77 @@
+FMT VIDEO EDITOR — LEES DIT EERST
+
+Maak van een interview een video: kies fragmenten, zet ze in volgorde, voeg
+ondertitels toe en exporteer een MP4.
+
+Ik maakte dit met AI omdat ik het zelf nodig heb. Gebruik het zoals het is,
+of neem het als vertrekpunt voor je eigen versie.
+
+WAT HEB JE GEDOWNLOAD?
+
+Dit is een proefversie van de broncode, geen kant-en-klare app. Je werkt na
+installatie lokaal in je browser. Je opnamen en montages blijven op je computer.
+
+VOORBEREIDEN
+
+Installeer eerst:
+- Node.js LTS, versie 22.16 of nieuwer: https://nodejs.org/en/download
+- Python 3.11 of nieuwer: https://www.python.org/downloads/
+- FFmpeg met ffprobe: https://ffmpeg.org/download.html
+- Google Chrome of Chromium.
+
+Op Windows moet Python aan PATH zijn toegevoegd. FFmpeg en ffprobe moeten
+vanuit de terminal bereikbaar zijn. De eerste installatie vraagt internet.
+Zorg ook voor voldoende vrije ruimte: bronvideo's en exports kunnen groot zijn.
+De uitgebreide installatie-uitleg staat in README.md.
+
+INSTALLEREN EN STARTEN
+
+1. Pak de hele ZIP uit in een eigen map. Gebruik bij een update een nieuwe map;
+   overschrijf je bestaande installatie met projecten niet.
+2. Open voor de eenmalige installatie het bestand voor jouw systeem:
+   Mac: Installeer FMT Video Editor.command
+   Windows: Installeer FMT Video Editor.bat
+   Linux: voer sh "Installeer FMT Video Editor.sh" uit in de uitgepakte map.
+3. Open daarna Start FMT Video Editor.command (Mac), .bat (Windows), of voer
+   sh "Start FMT Video Editor.sh" uit (Linux).
+4. Open http://localhost:4319 als je browser niet vanzelf verschijnt. Houd het
+   terminalvenster open. Stop de editor met Ctrl+C in dat venster.
+
+EERSTE VIDEO
+
+1. Voeg je eigen video of audio toe en kies Zelf monteren — zonder AI of diensten.
+2. Beluister de werkfragmenten en pas begin, einde en volgorde zelf aan.
+   De eerste fragmenten zijn geen automatische selectie van goede knippen.
+3. Schrijf gewenste ondertitels. Zet bij export Ondertitels in de video opnemen
+   aan als je ze ook in de MP4 wilt zien.
+4. Bekijk en beluister de montage zelf. Kies Exporteer video en Maak eindmontage.
+5. Download de uitvoer en open de MP4 buiten de editor. Er is geen YouTube-upload.
+
+Liever eerst oefenen? Voer in de projectmap npm run demo uit. Dat maakt een
+fictieve stille video; die is geen bewijs van spraak- of knipkwaliteit.
+
+BEWAREN EN EIGEN STIJL
+
+Je werk staat in app/data/ van deze installatie. Bewaar die hele map om projecten
+te behouden of te verplaatsen. Een export vervangt geen back-up van je project.
+Bij Interviewinstellingen → Eigen stijl kun je een eigen naam, website en logo
+bewaren. Zonder instellingen blijft je uitvoer merkloos.
+
+De basis werkt zonder AI-account of betaalde dienst. Automatische transcriptie,
+extra modellen en audiodiensten zijn optioneel en hebben eigen installatie,
+voorwaarden en soms kosten. Zet die alleen bewust aan; lees eerst README.md.
+
+ALS HET VASTLOOPT OF JE IETS WILT AANPASSEN
+
+Voer node scripts/check-installation.mjs uit voor ontbrekende hulpmiddelen.
+Maak voor eigen wijzigingen eerst een kopie. Geef een AI-assistent de software
+met AGENTS.md en README.md, vraag één concrete wijziging en controleer daarna
+starten, bewaren, heropenen en exporteren. Deel geen interviews, sleutels of
+persoonlijke instellingen. Een gewone chat verandert je bestanden niet vanzelf.
+
+Bron en problemen melden: https://github.com/erwinblom/fmt-video-editor
+
+Code en technische documentatie vallen onder LICENSE. FMT-merken, fonts,
+HyperFrames, GSAP en aanvullende modellen hebben afzonderlijke voorwaarden;
+lees de meegeleverde rechten- en licentiedocumenten. Voor het verspreiden van
+een eigen versie gelden ook de merkvoorwaarden. Bewaar het originele pakket.

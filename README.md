@@ -1,5 +1,7 @@
 # FMT Video Editor
 
+Open na uitpakken eerst `lees-dit-eerst.txt` voor de korte startuitleg.
+
 **Maak van je interview een video om te delen: kies fragmenten, zet ze in volgorde en voeg ondertitels toe.**
 
 ![FMT Video Editor in gebruik: interviewmontage met hoofdstukken, ondertitels en cijferkaart](docs/images/fmt-video-editor.png)
